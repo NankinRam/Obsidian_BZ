@@ -1,0 +1,296 @@
+{
+  "main": {
+    "id": "03c56b1a3731d04c",
+    "type": "split",
+    "children": [
+      {
+        "id": "6799db7c466a69c3",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a052e2766e90f980",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "home/🏠 Главное меню БЗ.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": false
+              },
+              "icon": "lucide-file",
+              "title": "🏠 Главное меню БЗ"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "71afb42f3576b506",
+    "type": "split",
+    "children": [
+      {
+        "id": "6700354ab663b720",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "668817f9355272d9",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "home/🏠 Главное меню БЗ.md",
+                "collapseAll": true,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": true,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-coming-in",
+              "title": "Обратные ссылки для 🏠 Главное меню БЗ"
+            }
+          },
+          {
+            "id": "014710e4146ae1d7",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {},
+              "icon": "lucide-bookmark",
+              "title": "Закладки"
+            }
+          }
+        ]
+      },
+      {
+        "id": "eb57be4d0803abae",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "1c40c5ee83c7cbf6",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "home/🏠 Главное меню БЗ.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              },
+              "icon": "links-going-out",
+              "title": "Исходящие ссылки из 🏠 Главное меню БЗ"
+            }
+          }
+        ]
+      },
+      {
+        "id": "7f4661cd2b7cb688",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "a292ba652a00d57c",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical",
+                "autoReveal": false
+              },
+              "icon": "lucide-folder-closed",
+              "title": "Файловый менеджер"
+            }
+          },
+          {
+            "id": "f9a821666433f6ef",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              },
+              "icon": "lucide-search",
+              "title": "Поиск"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 413.5
+  },
+  "right": {
+    "id": "e729e7f3ee14360f",
+    "type": "split",
+    "children": [
+      {
+        "id": "51f17e215022f4d9",
+        "type": "tabs",
+        "dimension": 60.90395480225989,
+        "children": [
+          {
+            "id": "6c9f7033902e0e64",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              },
+              "icon": "lucide-tags",
+              "title": "Теги"
+            }
+          },
+          {
+            "id": "23e05df2aa0f7bc1",
+            "type": "leaf",
+            "state": {
+              "type": "localgraph",
+              "state": {
+                "file": "home/🏠 Главное меню БЗ.md",
+                "options": {
+                  "collapse-filter": false,
+                  "search": "",
+                  "localJumps": 1,
+                  "localBacklinks": true,
+                  "localForelinks": true,
+                  "localInterlinks": false,
+                  "showTags": false,
+                  "showAttachments": false,
+                  "hideUnresolved": false,
+                  "collapse-color-groups": false,
+                  "colorGroups": [
+                    {
+                      "query": "file:!!!",
+                      "color": {
+                        "a": 1,
+                        "rgb": 14701138
+                      }
+                    }
+                  ],
+                  "collapse-display": false,
+                  "showArrow": false,
+                  "textFadeMultiplier": 0,
+                  "nodeSizeMultiplier": 1,
+                  "lineSizeMultiplier": 1,
+                  "collapse-forces": true,
+                  "centerStrength": 0.518713248970312,
+                  "repelStrength": 10,
+                  "linkStrength": 1,
+                  "linkDistance": 250,
+                  "scale": 0.7514342322277635,
+                  "close": true
+                }
+              },
+              "icon": "lucide-git-fork",
+              "title": "Граф 🏠 Главное меню БЗ"
+            }
+          },
+          {
+            "id": "420cd827a18be9cb",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
+          }
+        ],
+        "currentTab": 1
+      },
+      {
+        "id": "3df570d82c0f51ab",
+        "type": "tabs",
+        "dimension": 39.09604519774011,
+        "children": [
+          {
+            "id": "5d6f90487e0dc7ac",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "home/🏠 Главное меню БЗ.md",
+                "followCursor": false,
+                "showSearch": false,
+                "searchQuery": ""
+              },
+              "icon": "lucide-list",
+              "title": "Структура 🏠 Главное меню БЗ"
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 579.5
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Меню быстрого перехода": false,
+      "graph:Граф": false,
+      "canvas:Создать новый холст": false,
+      "daily-notes:Сегодняшняя заметка": false,
+      "templates:Вставить шаблон": false,
+      "command-palette:Открыть палитру команд": false,
+      "github-sync:Sync with Remote": false,
+      "obsidian-git:Open Git source control": false
+    }
+  },
+  "active": "a052e2766e90f980",
+  "lastOpenFiles": [
+    "Японский палеолит (Период Ивадзюку).md",
+    "Префектура Гумма.md",
+    "История Японии.md",
+    "files/раковинная_куча.jpg",
+    "!!!Ледниковый период.md",
+    "!!!Плейстоцен.md",
+    "files/префектура_гумма.png",
+    "home/🏠 Главное меню БЗ.md",
+    "Жизненный цикл бина.md",
+    "Spring Beans.md",
+    "Spring Core.md",
+    "@Scope.md",
+    "Scopes.md",
+    "@ComponentScan.md",
+    "!!!@Controller.md",
+    "Inversion of Control (IoC).md",
+    "🍃Spring.md",
+    "Экономика и её сущность в фондовом рынке.md",
+    "Биржевая торговля.md",
+    "Видео.md",
+    "Видео про Петра I.md",
+    "Видео по истории России.md",
+    "!!!@Repository.md",
+    "!!!JInit 5.md",
+    "Тестирование в Java.md",
+    "MapStruct.md",
+    "DTO.md",
+    "files/два_бина_одного_типа.jpeg",
+    "files/зависимоть_a_от_b.jpeg",
+    "files/банк_как_посредник.png",
+    "files/области_git_2.webp",
+    "files/структура_банковской_системы.png",
+    "files/прямой_трансфер_p2p.png",
+    "draft",
+    "files/области_git_3.webp",
+    "files/области_git_1.webp",
+    "files/Без названия.canvas",
+    "home/home.css",
+    "home/Текстовый документ.txt",
+    "periodic/templates",
+    "periodic/weekly",
+    "periodic/daily",
+    "templates",
+    "project",
+    "periodic",
+    "home"
+  ]
+}
