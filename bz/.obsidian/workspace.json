@@ -8,18 +8,28 @@
         "type": "tabs",
         "children": [
           {
-            "id": "a052e2766e90f980",
+            "id": "bd69f8941af7aebd",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "home/🏠 Главное меню БЗ.md",
+                "file": "Java Core.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": false
               },
               "icon": "lucide-file",
-              "title": "🏠 Главное меню БЗ"
+              "title": "Java Core"
+            }
+          },
+          {
+            "id": "2c724c1916ff08f5",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "Граф"
             }
           }
         ]
@@ -41,7 +51,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "home/🏠 Главное меню БЗ.md",
+                "file": "Java Core.md",
                 "collapseAll": true,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -51,7 +61,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Обратные ссылки для 🏠 Главное меню БЗ"
+              "title": "Обратные ссылки для Java Core"
             }
           },
           {
@@ -76,12 +86,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "home/🏠 Главное меню БЗ.md",
+                "file": "Java Core.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Исходящие ссылки из 🏠 Главное меню БЗ"
+              "title": "Исходящие ссылки из Java Core"
             }
           }
         ]
@@ -154,7 +164,7 @@
             "state": {
               "type": "localgraph",
               "state": {
-                "file": "home/🏠 Главное меню БЗ.md",
+                "file": "Java Core.md",
                 "options": {
                   "collapse-filter": false,
                   "search": "",
@@ -190,7 +200,7 @@
                 }
               },
               "icon": "lucide-git-fork",
-              "title": "Граф 🏠 Главное меню БЗ"
+              "title": "Граф Java Core"
             }
           },
           {
@@ -217,13 +227,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "home/🏠 Главное меню БЗ.md",
+                "file": "Java Core.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Структура 🏠 Главное меню БЗ"
+              "title": "Структура Java Core"
             }
           }
         ]
@@ -234,6 +244,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "bases:Создать новую базу": false,
       "switcher:Меню быстрого перехода": false,
       "graph:Граф": false,
       "canvas:Создать новый холст": false,
@@ -244,8 +255,22 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "a052e2766e90f980",
+  "active": "bd69f8941af7aebd",
   "lastOpenFiles": [
+    "Типы данных.md",
+    "Java Core.md",
+    "🐸Java.md",
+    "home/🏠 Главное меню БЗ.md",
+    "!!!char.md",
+    "!!!boolean.md",
+    "!!!double.md",
+    "!!!float.md",
+    "!!!Конструктор классов.md",
+    "long.md",
+    "byte.md",
+    "int.md",
+    "short.md",
+    "Локальные переменные.md",
     "Японский палеолит (Период Ивадзюку).md",
     "Префектура Гумма.md",
     "История Японии.md",
@@ -253,7 +278,6 @@
     "!!!Ледниковый период.md",
     "!!!Плейстоцен.md",
     "files/префектура_гумма.png",
-    "home/🏠 Главное меню БЗ.md",
     "Жизненный цикл бина.md",
     "Spring Beans.md",
     "Spring Core.md",
@@ -261,18 +285,6 @@
     "Scopes.md",
     "@ComponentScan.md",
     "!!!@Controller.md",
-    "Inversion of Control (IoC).md",
-    "🍃Spring.md",
-    "Экономика и её сущность в фондовом рынке.md",
-    "Биржевая торговля.md",
-    "Видео.md",
-    "Видео про Петра I.md",
-    "Видео по истории России.md",
-    "!!!@Repository.md",
-    "!!!JInit 5.md",
-    "Тестирование в Java.md",
-    "MapStruct.md",
-    "DTO.md",
     "files/два_бина_одного_типа.jpeg",
     "files/зависимоть_a_от_b.jpeg",
     "files/банк_как_посредник.png",
